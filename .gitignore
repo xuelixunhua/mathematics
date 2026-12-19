@@ -1,0 +1,11 @@
+/书籍/
+/math_book.ipynb
+**/source_map.json
+*.mobi.bak
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
+*.pdf
+*.epub
+*.mobi
+/读书笔记/预测——方法与实践（第三版）/scripts/
