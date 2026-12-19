@@ -130,4 +130,3 @@ ETS 以误差、趋势和季节状态构造模型；ARIMA 以差分和自相关�
 
 - [第 9 章英文入口](https://otexts.com/fpp3/arima.html)
 - [第 9 章中文入口](https://otexts.com/fpp3cn/arima-cn.html)
-- 逐节链接见 [双语目录](../03_逐节双语目录.md)。
